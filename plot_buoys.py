@@ -1,3 +1,5 @@
+""" MIT License added """
+
 import geopandas as gpd
 from matplotlib.offsetbox import AnchoredText
 import matplotlib.pyplot as plt
