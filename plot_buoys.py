@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 
-def plot_buoy_data():
+def plot_buoy_data_renamed():
 
     # Load North Atlantic geojson
     north_atlantic = gpd.read_file("data/north_atlantic.geojson")
